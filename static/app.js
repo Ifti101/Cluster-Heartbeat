@@ -1,8 +1,7 @@
 (() => {
   "use strict";
 
-  // Same-origin by default (served by the FastAPI app itself). Falls back
-  // to localhost:8000 if this file is opened directly from disk (file://).
+
   const API_BASE = location.protocol === "file:" ? "http://127.0.0.1:8000" : "";
   const POLL_MS = 15000;
 
